@@ -2,14 +2,12 @@
 
 ![DUST](https://img.shields.io/badge/DUST-0.8.4-1f6feb) ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.x-8957e5) ![Version](https://img.shields.io/badge/version-1.0.1-2ea043)
 
-**🇷🇺 Русская версия ниже — [перейти](#русский)**
-
 > New models for DUST characters. Other players with the mod see them too.
 
 > [!WARNING]
 > **Still on v0.8.0 or older? Update now!** Versions 0.1.0–0.8.0 no longer work: they can't see skins from newer versions and leave junk data on the server. Download the latest version below and replace the old file (PC and Quest).
 
-### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/KM5YC5FjH)
+### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/4cwYjb8kat)
 
 <p align="center">
   <img src="media/before-after.png" alt="Kobold → Cowboy" width="600">
@@ -38,17 +36,7 @@
 
 ## Skins
 
-The mod comes with 14 skins. All the models are made by **Cinder**.
-
-| Skin | Class | | Skin | Class |
-|---|---|---|---|---|
-| Cowboy | Kobold | | Hound | Assassin |
-| Dark Knight | Sparrow | | Sunset | Crossbolt |
-| Enforcer | Roller | | Heavy Machinery | Scarab |
-| Gear | Reaper | | Nerd | Boulder |
-| Code Breaker | Seraph | | Neo | Jacket |
-| Ninja | Grappler | | Detective | Drone |
-| Observatory-49 | Golem | | Rollder | Roller |
+The mod comes with 14 skins.
 
 On PC you can only play Scarab and Drone. You see the other classes' skins on players in VR headsets.
 
@@ -93,85 +81,7 @@ The first button in the menu is the normal look without a skin.
 
 ## Help
 
-Something doesn't work, or you have an idea? Write to us on [Discord](https://discord.gg/KM5YC5FjH).
-
----
-
-## Русский
-
-> Новые модели для персонажей DUST. Их видят и другие игроки с модом.
-
-> [!WARNING]
-> **У тебя версия 0.8.0 или ниже? Срочно обнови!** Версии 0.1.0–0.8.0 больше не работают: они не видят скины игроков с новыми версиями и оставляют мусор на сервере. Скачай последнюю версию ниже и замени старый файл (ПК и Quest).
-
-### ⬇️ [Скачать для ПК](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Скачать для Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/KM5YC5FjH)
-
-## Что это
-
-- Мод меняет вид твоего персонажа на скин.
-- У каждого класса свои скины. Выбираешь в меню — мод запомнит.
-- Игроки с модом видят твой скин, а ты их. И на ПК, и на Quest.
-- Цвет команды остаётся.
-- В хабе есть терминал скинов: смотри все скины всех классов, а выбранный крутится голограммой на подставке. Рядом — зеркало.
-
-## Скины
-
-В моде уже есть 14 скинов. Все модели сделал **Cinder**.
-
-| Скин | Класс | | Скин | Класс |
-|---|---|---|---|---|
-| Cowboy | Kobold | | Hound | Assassin |
-| Dark Knight | Sparrow | | Sunset | Crossbolt |
-| Enforcer | Roller | | Heavy Machinery | Scarab |
-| Gear | Reaper | | Nerd | Boulder |
-| Code Breaker | Seraph | | Neo | Jacket |
-| Ninja | Grappler | | Detective | Drone |
-| Observatory-49 | Golem | | Rollder | Roller |
-
-На ПК можно играть только за Scarab и Drone. Скины других классов видно на игроках в VR-шлеме.
-
-## Установка
-
-### ПК
-
-1. Скачай [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) 0.7.x. Запусти установщик, выбери `Dust.exe` и нажми **Install**.
-2. Запусти игру один раз и закрой.
-3. Скачай [Skins.dll](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) и положи его в папку игры `Mods`.
-4. Запусти игру. В чёрном окне появится **Skins v1.0.1** — значит, всё работает!
-
-> Красные строки про **OpenXR** в чёрном окне — это нормально.
-
-### Meta Quest (без ПК)
-
-Компьютер нужен только один раз — чтобы поставить мод. Ещё понадобятся USB-кабель и DUST на шлеме.
-
-1. **Включи режим разработчика.** В телефоне: приложение **Meta Horizon** → **Menu** → **Devices** → твой шлем →
-   **Headset settings** → **Developer mode**. Если просит создать организацию —
-   создай её на [developers.meta.com](https://developers.meta.com/horizon/manage/organizations/create/), это бесплатно.
-2. **Подключи шлем** кабелем к компьютеру и надень его. В окне «Allow USB debugging?» поставь галочку
-   **Always allow from this computer** и нажми **Allow**.
-3. **Скачай [QuestPatcher](https://github.com/Lauriethefish/QuestPatcher/releases/latest/download/QuestPatcher-windows-standalone.zip)**, распакуй и запусти `QuestPatcher.exe`.
-4. **Выбери DUST:** вкладка **Tools & Options** → **Change App** → `org.VRDojo.Dust`.
-5. **Пропатчи игру:** вкладка **Patching** → загрузчик **Scotland2** → **Patch my app!** Подожди пару минут, кабель не отключай.
-6. **Скачай [Skins.qmod](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod)** и перетащи его в окно QuestPatcher.
-7. **Готово!** Отключи кабель и запусти DUST в шлеме.
-
-> Если DUST обновится, повтори шаг 5. Мод заново ставить не нужно.
-
-## Управление
-
-| | ПК | Quest |
-|---|---|---|
-| Открыть меню | F2 | Нажми левый стик (если есть другие моды с меню, выбери в списке **Skins**) |
-| Надеть скин | Клик или 1–4 | Наведи правый контроллер и нажми курок |
-| Другая страница | ← → | Стрелки внизу меню |
-| Терминал в хабе: нажать кнопку | Прицел на экран, левый клик | Наведи правый контроллер и нажми курок |
-
-Первая кнопка в меню — обычный вид без скина.
-
-## Помощь
-
-Что-то не работает или есть идея? Пиши в [Discord](https://discord.gg/KM5YC5FjH).
+Something doesn't work, or you have an idea? Write to us on [Discord](https://discord.gg/4cwYjb8kat).
 
 ---
 
