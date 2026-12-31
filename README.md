@@ -175,4 +175,4 @@ Something doesn't work, or you have an idea? Write to us on [Discord](https://di
 
 ---
 
-Made by **LolegRus** · skin models by **Cinder**
+Made by **LolegRus** · skin models by **CINDER_OF_THE_DEPTHS**
