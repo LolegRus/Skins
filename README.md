@@ -6,9 +6,14 @@
 
 ### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/4cwYjb8kat)
 
-<p align="center">
-  <img src="media/skin pack render.png" width="850">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="media/skin pack render.png" width="777">
+    </td>
+  </tr>
+</table>
+
 
 <table align="center">
   <tr>
@@ -16,12 +21,14 @@
     <td align="center"><img src="media/dark-knight.gif" alt="Dark Knight" width="240"><br><b>Dark Knight</b><br><sub>Sparrow</sub></td>
     <td align="center"><img src="media/ninja.gif" alt="Ninja" width="240"><br><b>Ninja</b><br><sub>Grappler</sub></td>
   </tr>
+  <tr></tr>
   <tr>
     <td align="center"><img src="media/heavy-machinery.gif" alt="Heavy Machinery" width="240"><br><b>Heavy Machinery</b><br><sub>Scarab</sub></td>
     <td align="center"><img src="media/neo.gif" alt="Neo" width="240"><br><b>Neo</b><br><sub>Jacket</sub></td>
     <td align="center"><img src="media/detective.gif" alt="Detective" width="240"><br><b>Detective</b><br><sub>Drone</sub></td>
   </tr>
 </table>
+
 
 ## Installation
 
