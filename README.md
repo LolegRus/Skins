@@ -34,13 +34,12 @@
 
 ### Meta Quest
 
-You only need a computer once — to install the mod. You also need a USB cable and DUST on the headset.
+You only need a computer once — to install the mod.
 
 1. **Turn on developer mode.** On your phone: the **Meta Horizon** app → **Menu** → **Devices** → your headset →
    **Headset settings** → **Developer mode**. If it asks you to create an organization,
    make one at [developers.meta.com](https://developers.meta.com/horizon/manage/organizations/create/) — it's free.
-2. **Plug the headset** into the computer and put it on. In "Allow USB debugging?" tick
-   **Always allow from this computer** and press **Allow**.
+2. **Plug the headset** into the computer and put it on. In "Allow USB debugging?" press **Allow**.
 3. **Download [QuestPatcher](https://github.com/Lauriethefish/QuestPatcher/releases/latest/download/QuestPatcher-windows-standalone.zip)**, unzip it and run `QuestPatcher.exe`.
 4. **Pick DUST:** **Tools & Options** tab → **Change App** → `org.VRDojo.Dust`.
 5. **Patch the game:** **Patching** tab → mod loader **Scotland2** → **Patch my app!** Wait a couple of minutes, keep the cable in.
