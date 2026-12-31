@@ -7,7 +7,7 @@
 ### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/4cwYjb8kat)
 
 <p align="center">
-  <img src="media/skin pack render.png" alt="Kobold → Cowboy" width="600">
+  <img src="media/skin pack render.png" width="850">
 </p>
 
 <table align="center">
