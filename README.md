@@ -31,12 +31,6 @@
 - Your team color stays.
 - In the hub there is a skin terminal: look through every skin of every class and see it spin on the hologram stand. Next to it is a mirror.
 
-## Skins
-
-The mod comes with 14 skins.
-
-On PC you can only play Scarab and Drone. You see the other classes' skins on players in VR headsets.
-
 ## Installation
 
 ### PC
@@ -45,8 +39,6 @@ On PC you can only play Scarab and Drone. You see the other classes' skins on pl
 2. Start the game once, then close it.
 3. Download [Skins.dll](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) and put it into the game's `Mods` folder.
 4. Start the game. In the black window you should see **Skins v1.0.1** — that means it works!
-
-> Red lines about **OpenXR** in the black window are normal.
 
 ### Meta Quest
 
