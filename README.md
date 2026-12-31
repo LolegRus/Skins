@@ -4,9 +4,6 @@
 
 > New models for DUST characters. Other players with the mod see them too.
 
-> [!WARNING]
-> **Still on v0.8.0 or older? Update now!** Versions 0.1.0–0.8.0 no longer work: they can't see skins from newer versions and leave junk data on the server. Download the latest version below and replace the old file (PC and Quest).
-
 ### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/4cwYjb8kat)
 
 <p align="center">
