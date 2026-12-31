@@ -51,7 +51,7 @@ On PC you can only play Scarab and Drone. You see the other classes' skins on pl
 
 > Red lines about **OpenXR** in the black window are normal.
 
-### Meta Quest (no PC)
+### Meta Quest
 
 You only need a computer once — to install the mod. You also need a USB cable and DUST on the headset.
 
