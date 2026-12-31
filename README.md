@@ -23,14 +23,6 @@
   </tr>
 </table>
 
-## What it is
-
-- The mod changes how your character looks.
-- Every class has its own skins. Pick one in the menu — the mod remembers it.
-- Players with the mod see your skin, and you see theirs. On PC and on Quest.
-- Your team color stays.
-- In the hub there is a skin terminal: look through every skin of every class and see it spin on the hologram stand. Next to it is a mirror.
-
 ## Installation
 
 ### PC
