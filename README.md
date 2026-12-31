@@ -30,7 +30,7 @@
 1. Get [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) 0.7.x. Run its installer, pick `Dust.exe` and press **Install**.
 2. Start the game once, then close it.
 3. Download [Skins.dll](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) and put it into the game's `Mods` folder.
-4. Start the game. In the black window you should see **Skins v1.0.1** — that means it works!
+4. Start the game and do the same things now with cool skins
 
 ### Meta Quest
 
