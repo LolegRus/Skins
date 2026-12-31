@@ -2,7 +2,7 @@
 
 ![DUST](https://img.shields.io/badge/DUST-0.8.4-1f6feb) ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.x-8957e5) ![Version](https://img.shields.io/badge/version-1.0.1-2ea043)
 
-> New models for DUST characters. Other players with the mod see them too.
+> New models for DUST classes. Other players with the mod see them too.
 
 ### ⬇️ [Download for PC](https://github.com/LolegRus/Skins/releases/latest/download/Skins.dll) · [Download for Quest](https://github.com/LolegRus/Skins/releases/latest/download/Skins.qmod) · 💬 [Discord](https://discord.gg/4cwYjb8kat)
 
