@@ -74,8 +74,6 @@ You only need a computer once — to install the mod. You also need a USB cable 
 | Another page | ← → | Arrows at the bottom of the menu |
 | Hub terminal: press a button | Aim at the screen, left click | Point the right controller, pull the trigger |
 
-The first button in the menu is the normal look without a skin.
-
 ## Help
 
 Something doesn't work, or you have an idea? Write to us on [Discord](https://discord.gg/4cwYjb8kat).
